@@ -124,24 +124,34 @@ ecommerce-customer-intelligence/
 ## 11. Dashboard Screenshots
 
 ### Executive Overview
-![Executive Overview](screenshots/01_executive_overview.png)
+
+![Executive Overview](./screenshots/01_executive_overview.png)
 
 ### Sales & Business Analytics
-![Sales Analytics](screenshots/02_sales_analytics/02_01_sales_analytics.png)
-![Payment and State Analysis](screenshots/02_sales_analytics/02_02_payment_and_state_analysis.png)
+
+![Sales Analytics](./screenshots/02_sales_analytics/02_01_sales_analytics.png)
+
+![Payment and State Analysis](./screenshots/02_sales_analytics/02_02_payment_and_state_analysis.png)
 
 ### Customer Sentiment Intelligence
-![Customer Sentiment 1](screenshots/03_customer_sentiment/03_01_customer_sentiment.png)
-![Customer Sentiment 2](screenshots/03_customer_sentiment/03_02_customer_sentiment.png)
+
+![Customer Sentiment 1](./screenshots/03_customer_sentiment/03_01_customer_sentiment.png)
+
+![Customer Sentiment 2](./screenshots/03_customer_sentiment/03_02_customer_sentiment.png)
 
 ### Machine Learning Insights
-![Machine Learning 1](screenshots/04_machine_learning/04_01_machine_learning.png)
-![Machine Learning 2](screenshots/04_machine_learning/04_02_machine_learning.png)
+
+![Machine Learning 1](./screenshots/04_machine_learning/04_01_machine_learning.png)
+
+![Machine Learning 2](./screenshots/04_machine_learning/04_02_machine_learning.png)
 
 ### Customer Review Explorer
-![Review Explorer 1](screenshots/05_customer_review_explorer/05_01_review_explorer.png)
-![Review Explorer 2](screenshots/05_customer_review_explorer/05_02_review_explorer.png)
-![Review Explorer 3](screenshots/05_customer_review_explorer/05_03_review_explorer.png)
+
+![Review Explorer 1](./screenshots/05_customer_review_explorer/05_01_review_explorer.png)
+
+![Review Explorer 2](./screenshots/05_customer_review_explorer/05_02_review_explorer.png)
+
+![Review Explorer 3](./screenshots/05_customer_review_explorer/05_03_review_explorer.png)
 
 ---
 
