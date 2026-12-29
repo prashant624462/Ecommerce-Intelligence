@@ -54,7 +54,9 @@ flowchart LR
 
 ---
 
-## 5. Project Folder Structure
+## 5. Intended Project Folder Structure
+
+The original folder layout below is required for the documented setup commands. The current GitHub upload places the files in the repository root; restore the original directories before running the pipeline.
 
 ```text
 ecommerce-customer-intelligence/
@@ -97,7 +99,7 @@ ecommerce-customer-intelligence/
 
 ## 8. DuckDB SQL Analytics
 
-[`src/sql_analytics.py`](src/sql_analytics.py) registers zero-copy SQL views over the processed Parquet tables and computes KPIs, monthly revenue trends, top categories by revenue (`SUM(price)`) and order volume (`COUNT(DISTINCT order_id)`), payment type shares, review distributions, and state-level delivery performance.
+[`src/sql_analytics.py`](./sql_analytics.py) registers zero-copy SQL views over the processed Parquet tables and computes KPIs, monthly revenue trends, top categories by revenue (`SUM(price)`) and order volume (`COUNT(DISTINCT order_id)`), payment type shares, review distributions, and state-level delivery performance.
 
 ---
 
@@ -123,35 +125,37 @@ ecommerce-customer-intelligence/
 
 ## 11. Dashboard Screenshots
 
+The following paths match the current GitHub repository root.
+
 ### Executive Overview
 
-![Executive Overview](./screenshots/01_executive_overview.png)
+![Executive Overview](./01_executive_overview.png)
 
 ### Sales & Business Analytics
 
-![Sales Analytics](./screenshots/02_sales_analytics/02_01_sales_analytics.png)
+![Sales Analytics](./02_01_sales_analytics.png)
 
-![Payment and State Analysis](./screenshots/02_sales_analytics/02_02_payment_and_state_analysis.png)
+![Payment and State Analysis](./02_02_payment_and_state_analysis.png)
 
 ### Customer Sentiment Intelligence
 
-![Customer Sentiment 1](./screenshots/03_customer_sentiment/03_01_customer_sentiment.png)
+![Customer Sentiment 1](./03_01_customer_sentiment.png)
 
-![Customer Sentiment 2](./screenshots/03_customer_sentiment/03_02_customer_sentiment.png)
+![Customer Sentiment 2](./03_02_customer_sentiment.png)
 
 ### Machine Learning Insights
 
-![Machine Learning 1](./screenshots/04_machine_learning/04_01_machine_learning.png)
+![Machine Learning 1](./04_01_machine_learning.png)
 
-![Machine Learning 2](./screenshots/04_machine_learning/04_02_machine_learning.png)
+![Machine Learning 2](./04_02_machine_learning.png)
 
 ### Customer Review Explorer
 
-![Review Explorer 1](./screenshots/05_customer_review_explorer/05_01_review_explorer.png)
+![Review Explorer 1](./05_01_review_explorer.png)
 
-![Review Explorer 2](./screenshots/05_customer_review_explorer/05_02_review_explorer.png)
+![Review Explorer 2](./05_02_review_explorer.png)
 
-![Review Explorer 3](./screenshots/05_customer_review_explorer/05_03_review_explorer.png)
+![Review Explorer 3](./05_03_review_explorer.png)
 
 ---
 
